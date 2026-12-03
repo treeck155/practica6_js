@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Práctica N°6 - JavaScript DOM 1</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 820px;
+      margin: 24px auto;
+      padding: 0 16px;
+      line-height: 1.5;
+    }
+    section {
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      padding: 14px;
+      margin-bottom: 18px;
+    }
+    input, select, textarea, button {
+      margin: 6px 0;
+      padding: 6px 10px;
+    }
+    textarea {
+      width: 100%;
+      min-height: 70px;
+    }
+    .resultado {
+      margin-top: 10px;
+      padding: 8px;
+      background: #f5f5f5;
+      border-radius: 4px;
+    }
+    .prioridad-alta {
+      color: #b30000;
+      background-color: #ffe5e5;
+      font-weight: bold;
+      padding: 4px 8px;
+      margin-bottom: 4px;
+    }
+    .prioridad-media {
+      color: #8a6500;
+      background-color: #fff6cc;
+      padding: 4px 8px;
+      margin-bottom: 4px;
+    }
+    .prioridad-baja {
+      color: #146c2e;
+      background-color: #e3f7e8;
+      padding: 4px 8px;
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Práctica N°6 — JavaScript DOM 1</h1>
+
+  <section>
+    <h2>Ejercicio 1: Calificaciones</h2>
+    <input type="text" id="calificacionesInput" placeholder="7.5, 8.9, 6.0, 9.5">
+    <button type="button" id="btnCalcularNotas">Calcular</button>
+    <div id="resultadoNotas" class="resultado"></div>
+  </section>
+
+  <section>
+    <h2>Ejercicio 2: Clave de acceso</h2>
+    <input type="text" id="user" placeholder="dev_user">
+    <input type="text" id="tempKey" placeholder="12345">
+    <button type="button" id="btnGenerarClave">Generar clave</button>
+    <p id="resultadoClave" class="resultado"></p>
+  </section>
+
+  <section>
+    <h2>Ejercicio 3: Validación de campos</h2>
+    <input type="text" id="campoA" placeholder="Campo A (no vacio)">
+    <input type="text" id="campoB" placeholder="Campo B (min. 8 caracteres)">
+    <button type="button" id="btnValidarCampos">Validar</button>
+    <div id="resultadoValidacion" class="resultado"></div>
+  </section>
+
+  <section>
+    <h2>Ejercicio 4: Notificaciones</h2>
+    <input type="text" id="mensaje" placeholder="Error de conexion a la base de datos.">
+    <select id="prioridad">
+      <option value="alta">alta</option>
+      <option value="media">media</option>
+      <option value="baja">baja</option>
+    </select>
+    <button type="button" id="btnAgregarNotif">Agregar notificacion</button>
+    <ul id="listaNotificaciones" class="resultado"></ul>
+  </section>
+
+  <section>
+    <h2>Ejercicio 5: Contador y resumen de palabras</h2>
+    <textarea id="contenidoTextarea" placeholder="El desarrollo front-end es crucial para la experiencia del usuario. JavaScript permite interactividad y dinamismo."></textarea>
+    <br>
+    <input type="number" id="limiteInput" placeholder="8" min="1">
+    <button type="button" id="btnResumir">Generar resumen</button>
+    <div id="resultadoResumen" class="resultado"></div>
+  </section>
+
+  <section>
+    <h2>Ejercicio 6: Registro de correos</h2>
+    <input type="email" id="emailInput" placeholder="test@example.com">
+    <input type="text" id="nombreInput" placeholder="Alex">
+    <button type="button" id="btnRegistrarEmail">Registrar</button>
+    <div id="mensajeRegistro" class="resultado"></div>
+    <ul id="listaSuscriptores" class="resultado"></ul>
+  </section>
+
+  <section>
+    <h2>Ejercicio 7: Generador de ID y clases CSS</h2>
+    <input type="text" id="elementId" placeholder="hero-banner">
+    <input type="text" id="tags" placeholder="promocion, activo, grande">
+    <button type="button" id="btnGenerarHtml">Generar estructura</button>
+    <div id="resultadoHtml" class="resultado"></div>
+  </section>
+
+  <script src="practica6.js"></script>
+</body>
+</html>
